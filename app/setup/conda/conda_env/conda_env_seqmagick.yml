@@ -7,7 +7,7 @@ dependencies:
   - _openmp_mutex=4.5=2_gnu
   - biopython=1.84=py312h9a8786e_0
   - bzip2=1.0.8=h4bc722e_7
-  - ca-certificates=2024.12.14=hbcca054_0
+  - ca-certificates>=2026.10.19
   - ld_impl_linux-64=2.43=h712a8e2_2
   - libblas=3.9.0=26_linux64_openblas
   - libcblas=3.9.0=26_linux64_openblas
