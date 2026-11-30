@@ -6,7 +6,7 @@ dependencies:
   - _libgcc_mutex=0.1=conda_forge
   - _openmp_mutex=4.5=2_gnu
   - bzip2=1.0.8=h4bc722e_7
-  - ca-certificates=2024.12.14=hbcca054_0
+  - ca-certificates>=2026.10.19
   - ld_impl_linux-64=2.43=h712a8e2_2
   - libexpat=2.6.4=h5888daf_0
   - libffi=3.4.2=h7f98852_5

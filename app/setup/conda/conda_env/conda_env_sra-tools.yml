@@ -6,7 +6,7 @@ dependencies:
   - _libgcc_mutex=0.1=conda_forge
   - _openmp_mutex=4.5=2_gnu
   - c-ares=1.34.5=hb9d3cd8_0
-  - ca-certificates=2025.6.15=hbd8a1cb_0
+  - ca-certificates>=2026.10.19
   - curl=8.14.1=h332b0f4_0
   - keyutils=1.6.1=h166bdaf_0
   - krb5=1.21.3=h659f571_0

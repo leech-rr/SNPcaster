@@ -7,7 +7,7 @@ dependencies:
   - _openmp_mutex=4.5=2_gnu
   - bzip2=1.0.8=h4bc722e_7
   - c-ares=1.34.3=heb4867d_0
-  - ca-certificates=2024.8.30=hbcca054_0
+  - ca-certificates>=2026.10.19
   - htslib=1.21=h5efdd21_0
   - keyutils=1.6.1=h166bdaf_0
   - krb5=1.21.3=h659f571_0

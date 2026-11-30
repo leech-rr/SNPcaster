@@ -7,7 +7,7 @@ dependencies:
   - _openmp_mutex=4.5=2_gnu
   - atk-1.0=2.38.0=h04ea711_2
   - bzip2=1.0.8=h4bc722e_7
-  - ca-certificates=2025.1.31=hbcca054_0
+  - ca-certificates>=2026.10.19
   - cairo=1.16.0=h9f066cc_1006
   - expat=2.2.10=h9c3ff4c_0
   - font-ttf-dejavu-sans-mono=2.37=hab24e00_0

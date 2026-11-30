@@ -15,7 +15,7 @@ dependencies:
   - bwa=0.7.17=he4a0461_11
   - bzip2=1.0.8=hd590300_5
   - c-ares=1.25.0=hd590300_0
-  - ca-certificates=2023.11.17=hbcca054_0
+  - ca-certificates>=2026.10.19
   - cairo=1.16.0=ha61ee94_1014
   - clustalo=1.2.4=hdbdd923_7
   - clustalw=2.1=h4ac6f70_9

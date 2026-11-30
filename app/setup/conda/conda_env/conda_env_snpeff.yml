@@ -6,7 +6,7 @@ dependencies:
   - _openmp_mutex=4.5=20_gnu
   - alsa-lib=1.2.16.1=hb03c661_0
   - bzip2=1.0.8=hda65f42_10
-  - ca-certificates=2026.7.22=hbd8a1cb_0
+  - ca-certificates>=2026.10.19
   - cairo=1.18.4=he90730b_1
   - font-ttf-dejavu-sans-mono=2.37=hab24e00_0
   - font-ttf-inconsolata=3.000=h77eed37_0
