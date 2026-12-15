@@ -1,7 +1,7 @@
 services:
   snpcaster:
-    container_name: snpcaster-1.1.1
-    image: &snpcaster-image snpcaster:1.1.1
+    container_name: snpcaster-1.1.2
+    image: &snpcaster-image snpcaster:1.1.2
     shm_size: '2gb'
     build:
       context: app
