@@ -6,11 +6,12 @@ SNPcaster is an analysis pipeline that performs the following processes on short
 - SNPcaster
   - SNP analysis + Phylogenetic tree construction
 
-## Custom ChatGPT
-We provide a dedicated custom ChatGPT to support you with questions and troubleshooting while using SNPcaster.<br/>
-You can access it from the URL below.<br/>  
+## Gemini Notebook
+We provide a dedicated Gemini Notebook to support you with questions and troubleshooting while using SNPcaster.<br/>
+You can access it from the URL below.<br/>
+*Note: A Google account is required to use Gemini Notebook.*
 
-[SNPcaster GPT](https://chatgpt.com/g/g-69118b0d42f48191906ba605a540cba8-snpcaster-gpt)
+[SNPcaster Gemini Notebook](https://notebook.google.com/notebook/35705f30-53ae-43c3-8ea7-b91b5869eef6)
 
 ## Installation
 Please follow the steps below to start SNPcaster.<br>
