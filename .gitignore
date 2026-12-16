@@ -166,3 +166,6 @@ app/test/it/
 # Custom setup script
 app/setup/custom_setup.sh
 
+# Generated notebook PDFs
+tools/notebook_to_pdf/output/
+

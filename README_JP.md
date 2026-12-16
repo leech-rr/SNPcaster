@@ -6,11 +6,12 @@ SNPcasterは次世代シーケンサーから得たショートリードデー�
 - SNPcaster
   - SNP解析 + 系統樹作成
 
-## カスタムChatGPT
-SNPcasterの利用にあたって、質問やエラーの解決をサポートする専用のカスタムChatGPTを用意しています。<br/>
-以下のURLからアクセスできますので、ぜひご活用ください。<br/> 
+## Gemini Notebook
+SNPcasterの利用にあたって、質問やエラーの解決をサポートする専用のGemini Notebookを用意しています。<br/>
+以下のURLからアクセスできますので、ぜひご活用ください。<br/>
+*※Gemini Notebookの利用にはGoogleアカウントが必要です。*
 
-[SNPcaster GPT](https://chatgpt.com/g/g-69118b0d42f48191906ba605a540cba8-snpcaster-gpt)
+[SNPcaster Gemini Notebook](https://notebook.google.com/notebook/35705f30-53ae-43c3-8ea7-b91b5869eef6)
 
 ## インストール方法
 以下の手順でSNPcasterを起動してください。<br>
